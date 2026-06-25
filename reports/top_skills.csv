@@ -1,0 +1,31 @@
+skill,skill_category,avg_demand,vacancies,salary_premium_rub,profession_coverage
+SQL,data,64.02,16117.0,31903.0,9
+JavaScript,frontend,62.6,14631.0,21564.0,7
+Python,backend,60.79,10988.0,27983.0,6
+PostgreSQL,data,60.34,14942.0,28451.0,8
+TypeScript,frontend,59.91,8772.0,25383.0,3
+REST API,backend,59.35,16257.0,21821.0,10
+Docker,devops/cloud,58.31,13870.0,27743.0,8
+React,frontend,55.92,9422.0,15128.0,4
+Git,hard skill,50.68,12315.0,16165.0,8
+Node.js,backend,49.2,7268.0,11777.0,4
+Next.js,frontend,46.32,5860.0,8527.0,2
+CI/CD,devops/cloud,45.92,6558.0,8443.0,3
+ETL,data,45.72,4479.0,6746.0,1
+Kubernetes,devops/cloud,45.72,5491.0,22537.0,2
+Linux,devops/cloud,44.78,5366.0,7060.0,2
+FastAPI,backend,44.0,5300.0,22143.0,2
+ML,data,43.07,4169.0,13510.0,1
+Product Metrics,data,42.53,7075.0,7186.0,4
+BI,data,41.05,3905.0,5342.0,1
+Tailwind CSS,frontend,40.94,4212.0,4412.0,1
+HTML/CSS,frontend,40.38,5457.0,7170.0,3
+Data Visualization,data,40.07,3961.0,11505.0,1
+Yandex Cloud,devops/cloud,39.9,6174.0,20516.0,4
+Autotests,hard skill,39.72,4084.0,3742.0,1
+Playwright,hard skill,38.85,4111.0,2940.0,1
+Monitoring,devops/cloud,38.64,4593.0,3876.0,2
+Spark,data,38.54,3782.0,17654.0,1
+Airflow,data,38.2,4208.0,17697.0,1
+MLOps,data,37.53,3990.0,17670.0,1
+Analytics,data,37.44,4465.0,3348.0,2

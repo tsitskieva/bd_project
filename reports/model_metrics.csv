@@ -1,0 +1,4 @@
+model,mae,rmse,mape_percent,r2
+RandomForest,0.352,0.623,1.343,0.9977
+Ridge,1.033,1.424,3.641,0.9879
+GradientBoosting,2.054,2.711,7.499,0.9562

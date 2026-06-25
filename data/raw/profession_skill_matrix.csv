@@ -1,0 +1,696 @@
+profession,industry,experience_level,skill,importance_score,required_level,is_core_skill
+Frontend-разработчик,Веб-разработка,Стажёр,JavaScript,95.31,1,1
+Frontend-разработчик,Веб-разработка,Junior,JavaScript,95.31,2,1
+Frontend-разработчик,Веб-разработка,Middle,JavaScript,95.31,4,1
+Frontend-разработчик,Веб-разработка,Senior,JavaScript,95.31,5,1
+Frontend-разработчик,Веб-разработка,Lead,JavaScript,95.31,5,1
+Frontend-разработчик,Веб-разработка,Стажёр,TypeScript,85.06,1,1
+Frontend-разработчик,Веб-разработка,Junior,TypeScript,85.06,2,1
+Frontend-разработчик,Веб-разработка,Middle,TypeScript,85.06,4,1
+Frontend-разработчик,Веб-разработка,Senior,TypeScript,85.06,5,1
+Frontend-разработчик,Веб-разработка,Lead,TypeScript,85.06,5,1
+Frontend-разработчик,Веб-разработка,Стажёр,React,83.53,1,1
+Frontend-разработчик,Веб-разработка,Junior,React,83.53,2,1
+Frontend-разработчик,Веб-разработка,Middle,React,83.53,4,1
+Frontend-разработчик,Веб-разработка,Senior,React,83.53,5,1
+Frontend-разработчик,Веб-разработка,Lead,React,83.53,5,1
+Frontend-разработчик,Веб-разработка,Стажёр,HTML/CSS,79.95,1,1
+Frontend-разработчик,Веб-разработка,Junior,HTML/CSS,79.95,2,1
+Frontend-разработчик,Веб-разработка,Middle,HTML/CSS,79.95,3,1
+Frontend-разработчик,Веб-разработка,Senior,HTML/CSS,79.95,4,1
+Frontend-разработчик,Веб-разработка,Lead,HTML/CSS,79.95,5,1
+Frontend-разработчик,Веб-разработка,Стажёр,REST API,72.38,1,0
+Frontend-разработчик,Веб-разработка,Junior,REST API,72.38,2,0
+Frontend-разработчик,Веб-разработка,Middle,REST API,72.38,3,0
+Frontend-разработчик,Веб-разработка,Senior,REST API,72.38,4,0
+Frontend-разработчик,Веб-разработка,Lead,REST API,72.38,5,0
+Frontend-разработчик,Веб-разработка,Стажёр,Git,65.57,1,0
+Frontend-разработчик,Веб-разработка,Junior,Git,65.57,2,0
+Frontend-разработчик,Веб-разработка,Middle,Git,65.57,3,0
+Frontend-разработчик,Веб-разработка,Senior,Git,65.57,4,0
+Frontend-разработчик,Веб-разработка,Lead,Git,65.57,5,0
+Frontend-разработчик,Веб-разработка,Стажёр,Tailwind CSS,57.14,1,0
+Frontend-разработчик,Веб-разработка,Junior,Tailwind CSS,57.14,2,0
+Frontend-разработчик,Веб-разработка,Middle,Tailwind CSS,57.14,3,0
+Frontend-разработчик,Веб-разработка,Senior,Tailwind CSS,57.14,4,0
+Frontend-разработчик,Веб-разработка,Lead,Tailwind CSS,57.14,5,0
+Frontend-разработчик,Веб-разработка,Стажёр,Vue,54.13,1,0
+Frontend-разработчик,Веб-разработка,Junior,Vue,54.13,2,0
+Frontend-разработчик,Веб-разработка,Middle,Vue,54.13,3,0
+Frontend-разработчик,Веб-разработка,Senior,Vue,54.13,4,0
+Frontend-разработчик,Веб-разработка,Lead,Vue,54.13,5,0
+Backend-разработчик,Веб-разработка,Стажёр,Python,98.74,1,1
+Backend-разработчик,Веб-разработка,Junior,Python,98.74,2,1
+Backend-разработчик,Веб-разработка,Middle,Python,98.74,4,1
+Backend-разработчик,Веб-разработка,Senior,Python,98.74,5,1
+Backend-разработчик,Веб-разработка,Lead,Python,98.74,5,1
+Backend-разработчик,Веб-разработка,Стажёр,Node.js,89.03,1,1
+Backend-разработчик,Веб-разработка,Junior,Node.js,89.03,2,1
+Backend-разработчик,Веб-разработка,Middle,Node.js,89.03,4,1
+Backend-разработчик,Веб-разработка,Senior,Node.js,89.03,5,1
+Backend-разработчик,Веб-разработка,Lead,Node.js,89.03,5,1
+Backend-разработчик,Веб-разработка,Стажёр,SQL,83.3,1,1
+Backend-разработчик,Веб-разработка,Junior,SQL,83.3,2,1
+Backend-разработчик,Веб-разработка,Middle,SQL,83.3,4,1
+Backend-разработчик,Веб-разработка,Senior,SQL,83.3,5,1
+Backend-разработчик,Веб-разработка,Lead,SQL,83.3,5,1
+Backend-разработчик,Веб-разработка,Стажёр,PostgreSQL,76.72,1,1
+Backend-разработчик,Веб-разработка,Junior,PostgreSQL,76.72,2,1
+Backend-разработчик,Веб-разработка,Middle,PostgreSQL,76.72,3,1
+Backend-разработчик,Веб-разработка,Senior,PostgreSQL,76.72,4,1
+Backend-разработчик,Веб-разработка,Lead,PostgreSQL,76.72,5,1
+Backend-разработчик,Веб-разработка,Стажёр,REST API,70.14,1,0
+Backend-разработчик,Веб-разработка,Junior,REST API,70.14,2,0
+Backend-разработчик,Веб-разработка,Middle,REST API,70.14,3,0
+Backend-разработчик,Веб-разработка,Senior,REST API,70.14,4,0
+Backend-разработчик,Веб-разработка,Lead,REST API,70.14,5,0
+Backend-разработчик,Веб-разработка,Стажёр,Docker,66.88,1,0
+Backend-разработчик,Веб-разработка,Junior,Docker,66.88,2,0
+Backend-разработчик,Веб-разработка,Middle,Docker,66.88,3,0
+Backend-разработчик,Веб-разработка,Senior,Docker,66.88,4,0
+Backend-разработчик,Веб-разработка,Lead,Docker,66.88,5,0
+Backend-разработчик,Веб-разработка,Стажёр,Redis,63.51,1,0
+Backend-разработчик,Веб-разработка,Junior,Redis,63.51,2,0
+Backend-разработчик,Веб-разработка,Middle,Redis,63.51,3,0
+Backend-разработчик,Веб-разработка,Senior,Redis,63.51,4,0
+Backend-разработчик,Веб-разработка,Lead,Redis,63.51,5,0
+Backend-разработчик,Веб-разработка,Стажёр,Go,56.7,1,0
+Backend-разработчик,Веб-разработка,Junior,Go,56.7,2,0
+Backend-разработчик,Веб-разработка,Middle,Go,56.7,3,0
+Backend-разработчик,Веб-разработка,Senior,Go,56.7,4,0
+Backend-разработчик,Веб-разработка,Lead,Go,56.7,5,0
+Fullstack-разработчик,Веб-разработка,Стажёр,JavaScript,94.89,1,1
+Fullstack-разработчик,Веб-разработка,Junior,JavaScript,94.89,2,1
+Fullstack-разработчик,Веб-разработка,Middle,JavaScript,94.89,4,1
+Fullstack-разработчик,Веб-разработка,Senior,JavaScript,94.89,5,1
+Fullstack-разработчик,Веб-разработка,Lead,JavaScript,94.89,5,1
+Fullstack-разработчик,Веб-разработка,Стажёр,TypeScript,86.79,1,1
+Fullstack-разработчик,Веб-разработка,Junior,TypeScript,86.79,2,1
+Fullstack-разработчик,Веб-разработка,Middle,TypeScript,86.79,4,1
+Fullstack-разработчик,Веб-разработка,Senior,TypeScript,86.79,5,1
+Fullstack-разработчик,Веб-разработка,Lead,TypeScript,86.79,5,1
+Fullstack-разработчик,Веб-разработка,Стажёр,React,84.34,1,1
+Fullstack-разработчик,Веб-разработка,Junior,React,84.34,2,1
+Fullstack-разработчик,Веб-разработка,Middle,React,84.34,4,1
+Fullstack-разработчик,Веб-разработка,Senior,React,84.34,5,1
+Fullstack-разработчик,Веб-разработка,Lead,React,84.34,5,1
+Fullstack-разработчик,Веб-разработка,Стажёр,Node.js,80.1,1,1
+Fullstack-разработчик,Веб-разработка,Junior,Node.js,80.1,2,1
+Fullstack-разработчик,Веб-разработка,Middle,Node.js,80.1,3,1
+Fullstack-разработчик,Веб-разработка,Senior,Node.js,80.1,4,1
+Fullstack-разработчик,Веб-разработка,Lead,Node.js,80.1,5,1
+Fullstack-разработчик,Веб-разработка,Стажёр,PostgreSQL,73.02,1,0
+Fullstack-разработчик,Веб-разработка,Junior,PostgreSQL,73.02,2,0
+Fullstack-разработчик,Веб-разработка,Middle,PostgreSQL,73.02,3,0
+Fullstack-разработчик,Веб-разработка,Senior,PostgreSQL,73.02,4,0
+Fullstack-разработчик,Веб-разработка,Lead,PostgreSQL,73.02,5,0
+Fullstack-разработчик,Веб-разработка,Стажёр,REST API,64.99,1,0
+Fullstack-разработчик,Веб-разработка,Junior,REST API,64.99,2,0
+Fullstack-разработчик,Веб-разработка,Middle,REST API,64.99,3,0
+Fullstack-разработчик,Веб-разработка,Senior,REST API,64.99,4,0
+Fullstack-разработчик,Веб-разработка,Lead,REST API,64.99,5,0
+Fullstack-разработчик,Веб-разработка,Стажёр,Docker,61.89,1,0
+Fullstack-разработчик,Веб-разработка,Junior,Docker,61.89,2,0
+Fullstack-разработчик,Веб-разработка,Middle,Docker,61.89,3,0
+Fullstack-разработчик,Веб-разработка,Senior,Docker,61.89,4,0
+Fullstack-разработчик,Веб-разработка,Lead,Docker,61.89,5,0
+Fullstack-разработчик,Веб-разработка,Стажёр,Next.js,50.33,1,0
+Fullstack-разработчик,Веб-разработка,Junior,Next.js,50.33,2,0
+Fullstack-разработчик,Веб-разработка,Middle,Next.js,50.33,3,0
+Fullstack-разработчик,Веб-разработка,Senior,Next.js,50.33,4,0
+Fullstack-разработчик,Веб-разработка,Lead,Next.js,50.33,5,0
+Python Web Developer,Backend,Стажёр,Python,98.4,1,1
+Python Web Developer,Backend,Junior,Python,98.4,2,1
+Python Web Developer,Backend,Middle,Python,98.4,4,1
+Python Web Developer,Backend,Senior,Python,98.4,5,1
+Python Web Developer,Backend,Lead,Python,98.4,5,1
+Python Web Developer,Backend,Стажёр,Django,90.75,1,1
+Python Web Developer,Backend,Junior,Django,90.75,2,1
+Python Web Developer,Backend,Middle,Django,90.75,4,1
+Python Web Developer,Backend,Senior,Django,90.75,5,1
+Python Web Developer,Backend,Lead,Django,90.75,5,1
+Python Web Developer,Backend,Стажёр,FastAPI,86.03,1,1
+Python Web Developer,Backend,Junior,FastAPI,86.03,2,1
+Python Web Developer,Backend,Middle,FastAPI,86.03,4,1
+Python Web Developer,Backend,Senior,FastAPI,86.03,5,1
+Python Web Developer,Backend,Lead,FastAPI,86.03,5,1
+Python Web Developer,Backend,Стажёр,SQL,77.32,1,1
+Python Web Developer,Backend,Junior,SQL,77.32,2,1
+Python Web Developer,Backend,Middle,SQL,77.32,3,1
+Python Web Developer,Backend,Senior,SQL,77.32,4,1
+Python Web Developer,Backend,Lead,SQL,77.32,5,1
+Python Web Developer,Backend,Стажёр,PostgreSQL,70.27,1,0
+Python Web Developer,Backend,Junior,PostgreSQL,70.27,2,0
+Python Web Developer,Backend,Middle,PostgreSQL,70.27,3,0
+Python Web Developer,Backend,Senior,PostgreSQL,70.27,4,0
+Python Web Developer,Backend,Lead,PostgreSQL,70.27,5,0
+Python Web Developer,Backend,Стажёр,REST API,62.15,1,0
+Python Web Developer,Backend,Junior,REST API,62.15,2,0
+Python Web Developer,Backend,Middle,REST API,62.15,3,0
+Python Web Developer,Backend,Senior,REST API,62.15,4,0
+Python Web Developer,Backend,Lead,REST API,62.15,5,0
+Python Web Developer,Backend,Стажёр,Docker,65.61,1,0
+Python Web Developer,Backend,Junior,Docker,65.61,2,0
+Python Web Developer,Backend,Middle,Docker,65.61,3,0
+Python Web Developer,Backend,Senior,Docker,65.61,4,0
+Python Web Developer,Backend,Lead,Docker,65.61,5,0
+Python Web Developer,Backend,Стажёр,Git,54.53,1,0
+Python Web Developer,Backend,Junior,Git,54.53,2,0
+Python Web Developer,Backend,Middle,Git,54.53,3,0
+Python Web Developer,Backend,Senior,Git,54.53,4,0
+Python Web Developer,Backend,Lead,Git,54.53,5,0
+JavaScript Developer,Frontend/Backend,Стажёр,JavaScript,97.13,1,1
+JavaScript Developer,Frontend/Backend,Junior,JavaScript,97.13,2,1
+JavaScript Developer,Frontend/Backend,Middle,JavaScript,97.13,4,1
+JavaScript Developer,Frontend/Backend,Senior,JavaScript,97.13,5,1
+JavaScript Developer,Frontend/Backend,Lead,JavaScript,97.13,5,1
+JavaScript Developer,Frontend/Backend,Стажёр,TypeScript,91.05,1,1
+JavaScript Developer,Frontend/Backend,Junior,TypeScript,91.05,2,1
+JavaScript Developer,Frontend/Backend,Middle,TypeScript,91.05,4,1
+JavaScript Developer,Frontend/Backend,Senior,TypeScript,91.05,5,1
+JavaScript Developer,Frontend/Backend,Lead,TypeScript,91.05,5,1
+JavaScript Developer,Frontend/Backend,Стажёр,React,86.66,1,1
+JavaScript Developer,Frontend/Backend,Junior,React,86.66,2,1
+JavaScript Developer,Frontend/Backend,Middle,React,86.66,4,1
+JavaScript Developer,Frontend/Backend,Senior,React,86.66,5,1
+JavaScript Developer,Frontend/Backend,Lead,React,86.66,5,1
+JavaScript Developer,Frontend/Backend,Стажёр,Node.js,79.3,1,1
+JavaScript Developer,Frontend/Backend,Junior,Node.js,79.3,2,1
+JavaScript Developer,Frontend/Backend,Middle,Node.js,79.3,3,1
+JavaScript Developer,Frontend/Backend,Senior,Node.js,79.3,4,1
+JavaScript Developer,Frontend/Backend,Lead,Node.js,79.3,5,1
+JavaScript Developer,Frontend/Backend,Стажёр,REST API,72.6,1,0
+JavaScript Developer,Frontend/Backend,Junior,REST API,72.6,2,0
+JavaScript Developer,Frontend/Backend,Middle,REST API,72.6,3,0
+JavaScript Developer,Frontend/Backend,Senior,REST API,72.6,4,0
+JavaScript Developer,Frontend/Backend,Lead,REST API,72.6,5,0
+JavaScript Developer,Frontend/Backend,Стажёр,Git,65.61,1,0
+JavaScript Developer,Frontend/Backend,Junior,Git,65.61,2,0
+JavaScript Developer,Frontend/Backend,Middle,Git,65.61,3,0
+JavaScript Developer,Frontend/Backend,Senior,Git,65.61,4,0
+JavaScript Developer,Frontend/Backend,Lead,Git,65.61,5,0
+JavaScript Developer,Frontend/Backend,Стажёр,Next.js,61.01,1,0
+JavaScript Developer,Frontend/Backend,Junior,Next.js,61.01,2,0
+JavaScript Developer,Frontend/Backend,Middle,Next.js,61.01,3,0
+JavaScript Developer,Frontend/Backend,Senior,Next.js,61.01,4,0
+JavaScript Developer,Frontend/Backend,Lead,Next.js,61.01,5,0
+DevOps-инженер,Инфраструктура,Стажёр,Linux,97.55,1,1
+DevOps-инженер,Инфраструктура,Junior,Linux,97.55,2,1
+DevOps-инженер,Инфраструктура,Middle,Linux,97.55,4,1
+DevOps-инженер,Инфраструктура,Senior,Linux,97.55,5,1
+DevOps-инженер,Инфраструктура,Lead,Linux,97.55,5,1
+DevOps-инженер,Инфраструктура,Стажёр,Docker,90.32,1,1
+DevOps-инженер,Инфраструктура,Junior,Docker,90.32,2,1
+DevOps-инженер,Инфраструктура,Middle,Docker,90.32,4,1
+DevOps-инженер,Инфраструктура,Senior,Docker,90.32,5,1
+DevOps-инженер,Инфраструктура,Lead,Docker,90.32,5,1
+DevOps-инженер,Инфраструктура,Стажёр,Kubernetes,84.87,1,1
+DevOps-инженер,Инфраструктура,Junior,Kubernetes,84.87,2,1
+DevOps-инженер,Инфраструктура,Middle,Kubernetes,84.87,4,1
+DevOps-инженер,Инфраструктура,Senior,Kubernetes,84.87,5,1
+DevOps-инженер,Инфраструктура,Lead,Kubernetes,84.87,5,1
+DevOps-инженер,Инфраструктура,Стажёр,CI/CD,76.1,1,1
+DevOps-инженер,Инфраструктура,Junior,CI/CD,76.1,2,1
+DevOps-инженер,Инфраструктура,Middle,CI/CD,76.1,3,1
+DevOps-инженер,Инфраструктура,Senior,CI/CD,76.1,4,1
+DevOps-инженер,Инфраструктура,Lead,CI/CD,76.1,5,1
+DevOps-инженер,Инфраструктура,Стажёр,Monitoring,74.08,1,0
+DevOps-инженер,Инфраструктура,Junior,Monitoring,74.08,2,0
+DevOps-инженер,Инфраструктура,Middle,Monitoring,74.08,3,0
+DevOps-инженер,Инфраструктура,Senior,Monitoring,74.08,4,0
+DevOps-инженер,Инфраструктура,Lead,Monitoring,74.08,5,0
+DevOps-инженер,Инфраструктура,Стажёр,Yandex Cloud,66.48,1,0
+DevOps-инженер,Инфраструктура,Junior,Yandex Cloud,66.48,2,0
+DevOps-инженер,Инфраструктура,Middle,Yandex Cloud,66.48,3,0
+DevOps-инженер,Инфраструктура,Senior,Yandex Cloud,66.48,4,0
+DevOps-инженер,Инфраструктура,Lead,Yandex Cloud,66.48,5,0
+DevOps-инженер,Инфраструктура,Стажёр,Terraform,62.98,1,0
+DevOps-инженер,Инфраструктура,Junior,Terraform,62.98,2,0
+DevOps-инженер,Инфраструктура,Middle,Terraform,62.98,3,0
+DevOps-инженер,Инфраструктура,Senior,Terraform,62.98,4,0
+DevOps-инженер,Инфраструктура,Lead,Terraform,62.98,5,0
+DevOps-инженер,Инфраструктура,Стажёр,Git,46.16,1,0
+DevOps-инженер,Инфраструктура,Junior,Git,46.16,2,0
+DevOps-инженер,Инфраструктура,Middle,Git,46.16,3,0
+DevOps-инженер,Инфраструктура,Senior,Git,46.16,4,0
+DevOps-инженер,Инфраструктура,Lead,Git,46.16,5,0
+Cloud-инженер,Облачные сервисы,Стажёр,Yandex Cloud,91.74,1,1
+Cloud-инженер,Облачные сервисы,Junior,Yandex Cloud,91.74,2,1
+Cloud-инженер,Облачные сервисы,Middle,Yandex Cloud,91.74,4,1
+Cloud-инженер,Облачные сервисы,Senior,Yandex Cloud,91.74,5,1
+Cloud-инженер,Облачные сервисы,Lead,Yandex Cloud,91.74,5,1
+Cloud-инженер,Облачные сервисы,Стажёр,VK Cloud,86.63,1,1
+Cloud-инженер,Облачные сервисы,Junior,VK Cloud,86.63,2,1
+Cloud-инженер,Облачные сервисы,Middle,VK Cloud,86.63,4,1
+Cloud-инженер,Облачные сервисы,Senior,VK Cloud,86.63,5,1
+Cloud-инженер,Облачные сервисы,Lead,VK Cloud,86.63,5,1
+Cloud-инженер,Облачные сервисы,Стажёр,Kubernetes,84.83,1,1
+Cloud-инженер,Облачные сервисы,Junior,Kubernetes,84.83,2,1
+Cloud-инженер,Облачные сервисы,Middle,Kubernetes,84.83,4,1
+Cloud-инженер,Облачные сервисы,Senior,Kubernetes,84.83,5,1
+Cloud-инженер,Облачные сервисы,Lead,Kubernetes,84.83,5,1
+Cloud-инженер,Облачные сервисы,Стажёр,Docker,77.76,1,1
+Cloud-инженер,Облачные сервисы,Junior,Docker,77.76,2,1
+Cloud-инженер,Облачные сервисы,Middle,Docker,77.76,3,1
+Cloud-инженер,Облачные сервисы,Senior,Docker,77.76,4,1
+Cloud-инженер,Облачные сервисы,Lead,Docker,77.76,5,1
+Cloud-инженер,Облачные сервисы,Стажёр,Linux,72.1,1,0
+Cloud-инженер,Облачные сервисы,Junior,Linux,72.1,2,0
+Cloud-инженер,Облачные сервисы,Middle,Linux,72.1,3,0
+Cloud-инженер,Облачные сервисы,Senior,Linux,72.1,4,0
+Cloud-инженер,Облачные сервисы,Lead,Linux,72.1,5,0
+Cloud-инженер,Облачные сервисы,Стажёр,Terraform,68.69,1,0
+Cloud-инженер,Облачные сервисы,Junior,Terraform,68.69,2,0
+Cloud-инженер,Облачные сервисы,Middle,Terraform,68.69,3,0
+Cloud-инженер,Облачные сервисы,Senior,Terraform,68.69,4,0
+Cloud-инженер,Облачные сервисы,Lead,Terraform,68.69,5,0
+Cloud-инженер,Облачные сервисы,Стажёр,CI/CD,59.25,1,0
+Cloud-инженер,Облачные сервисы,Junior,CI/CD,59.25,2,0
+Cloud-инженер,Облачные сервисы,Middle,CI/CD,59.25,3,0
+Cloud-инженер,Облачные сервисы,Senior,CI/CD,59.25,4,0
+Cloud-инженер,Облачные сервисы,Lead,CI/CD,59.25,5,0
+Cloud-инженер,Облачные сервисы,Стажёр,Monitoring,57.52,1,0
+Cloud-инженер,Облачные сервисы,Junior,Monitoring,57.52,2,0
+Cloud-инженер,Облачные сервисы,Middle,Monitoring,57.52,3,0
+Cloud-инженер,Облачные сервисы,Senior,Monitoring,57.52,4,0
+Cloud-инженер,Облачные сервисы,Lead,Monitoring,57.52,5,0
+Data Engineer,Данные,Стажёр,SQL,95.01,1,1
+Data Engineer,Данные,Junior,SQL,95.01,2,1
+Data Engineer,Данные,Middle,SQL,95.01,4,1
+Data Engineer,Данные,Senior,SQL,95.01,5,1
+Data Engineer,Данные,Lead,SQL,95.01,5,1
+Data Engineer,Данные,Стажёр,Python,90.9,1,1
+Data Engineer,Данные,Junior,Python,90.9,2,1
+Data Engineer,Данные,Middle,Python,90.9,4,1
+Data Engineer,Данные,Senior,Python,90.9,5,1
+Data Engineer,Данные,Lead,Python,90.9,5,1
+Data Engineer,Данные,Стажёр,PostgreSQL,86.04,1,1
+Data Engineer,Данные,Junior,PostgreSQL,86.04,2,1
+Data Engineer,Данные,Middle,PostgreSQL,86.04,4,1
+Data Engineer,Данные,Senior,PostgreSQL,86.04,5,1
+Data Engineer,Данные,Lead,PostgreSQL,86.04,5,1
+Data Engineer,Данные,Стажёр,ETL,80.21,1,1
+Data Engineer,Данные,Junior,ETL,80.21,2,1
+Data Engineer,Данные,Middle,ETL,80.21,3,1
+Data Engineer,Данные,Senior,ETL,80.21,4,1
+Data Engineer,Данные,Lead,ETL,80.21,5,1
+Data Engineer,Данные,Стажёр,Spark,71.13,1,0
+Data Engineer,Данные,Junior,Spark,71.13,2,0
+Data Engineer,Данные,Middle,Spark,71.13,3,0
+Data Engineer,Данные,Senior,Spark,71.13,4,0
+Data Engineer,Данные,Lead,Spark,71.13,5,0
+Data Engineer,Данные,Стажёр,Airflow,63.7,1,0
+Data Engineer,Данные,Junior,Airflow,63.7,2,0
+Data Engineer,Данные,Middle,Airflow,63.7,3,0
+Data Engineer,Данные,Senior,Airflow,63.7,4,0
+Data Engineer,Данные,Lead,Airflow,63.7,5,0
+Data Engineer,Данные,Стажёр,Docker,61.59,1,0
+Data Engineer,Данные,Junior,Docker,61.59,2,0
+Data Engineer,Данные,Middle,Docker,61.59,3,0
+Data Engineer,Данные,Senior,Docker,61.59,4,0
+Data Engineer,Данные,Lead,Docker,61.59,5,0
+Data Engineer,Данные,Стажёр,Yandex Cloud,52.1,1,0
+Data Engineer,Данные,Junior,Yandex Cloud,52.1,2,0
+Data Engineer,Данные,Middle,Yandex Cloud,52.1,3,0
+Data Engineer,Данные,Senior,Yandex Cloud,52.1,4,0
+Data Engineer,Данные,Lead,Yandex Cloud,52.1,5,0
+ML Engineer,Искусственный интеллект,Стажёр,Python,96.38,1,1
+ML Engineer,Искусственный интеллект,Junior,Python,96.38,2,1
+ML Engineer,Искусственный интеллект,Middle,Python,96.38,4,1
+ML Engineer,Искусственный интеллект,Senior,Python,96.38,5,1
+ML Engineer,Искусственный интеллект,Lead,Python,96.38,5,1
+ML Engineer,Искусственный интеллект,Стажёр,SQL,87.65,1,1
+ML Engineer,Искусственный интеллект,Junior,SQL,87.65,2,1
+ML Engineer,Искусственный интеллект,Middle,SQL,87.65,4,1
+ML Engineer,Искусственный интеллект,Senior,SQL,87.65,5,1
+ML Engineer,Искусственный интеллект,Lead,SQL,87.65,5,1
+ML Engineer,Искусственный интеллект,Стажёр,ML,85.88,1,1
+ML Engineer,Искусственный интеллект,Junior,ML,85.88,2,1
+ML Engineer,Искусственный интеллект,Middle,ML,85.88,4,1
+ML Engineer,Искусственный интеллект,Senior,ML,85.88,5,1
+ML Engineer,Искусственный интеллект,Lead,ML,85.88,5,1
+ML Engineer,Искусственный интеллект,Стажёр,FastAPI,72.96,1,1
+ML Engineer,Искусственный интеллект,Junior,FastAPI,72.96,2,1
+ML Engineer,Искусственный интеллект,Middle,FastAPI,72.96,3,1
+ML Engineer,Искусственный интеллект,Senior,FastAPI,72.96,4,1
+ML Engineer,Искусственный интеллект,Lead,FastAPI,72.96,5,1
+ML Engineer,Искусственный интеллект,Стажёр,Docker,72.78,1,0
+ML Engineer,Искусственный интеллект,Junior,Docker,72.78,2,0
+ML Engineer,Искусственный интеллект,Middle,Docker,72.78,3,0
+ML Engineer,Искусственный интеллект,Senior,Docker,72.78,4,0
+ML Engineer,Искусственный интеллект,Lead,Docker,72.78,5,0
+ML Engineer,Искусственный интеллект,Стажёр,MLOps,65.61,1,0
+ML Engineer,Искусственный интеллект,Junior,MLOps,65.61,2,0
+ML Engineer,Искусственный интеллект,Middle,MLOps,65.61,3,0
+ML Engineer,Искусственный интеллект,Senior,MLOps,65.61,4,0
+ML Engineer,Искусственный интеллект,Lead,MLOps,65.61,5,0
+ML Engineer,Искусственный интеллект,Стажёр,PostgreSQL,64.34,1,0
+ML Engineer,Искусственный интеллект,Junior,PostgreSQL,64.34,2,0
+ML Engineer,Искусственный интеллект,Middle,PostgreSQL,64.34,3,0
+ML Engineer,Искусственный интеллект,Senior,PostgreSQL,64.34,4,0
+ML Engineer,Искусственный интеллект,Lead,PostgreSQL,64.34,5,0
+ML Engineer,Искусственный интеллект,Стажёр,Yandex Cloud,57.85,1,0
+ML Engineer,Искусственный интеллект,Junior,Yandex Cloud,57.85,2,0
+ML Engineer,Искусственный интеллект,Middle,Yandex Cloud,57.85,3,0
+ML Engineer,Искусственный интеллект,Senior,Yandex Cloud,57.85,4,0
+ML Engineer,Искусственный интеллект,Lead,Yandex Cloud,57.85,5,0
+Data Analyst,Аналитика,Стажёр,SQL,93.52,1,1
+Data Analyst,Аналитика,Junior,SQL,93.52,2,1
+Data Analyst,Аналитика,Middle,SQL,93.52,4,1
+Data Analyst,Аналитика,Senior,SQL,93.52,5,1
+Data Analyst,Аналитика,Lead,SQL,93.52,5,1
+Data Analyst,Аналитика,Стажёр,Python,90.54,1,1
+Data Analyst,Аналитика,Junior,Python,90.54,2,1
+Data Analyst,Аналитика,Middle,Python,90.54,4,1
+Data Analyst,Аналитика,Senior,Python,90.54,5,1
+Data Analyst,Аналитика,Lead,Python,90.54,5,1
+Data Analyst,Аналитика,Стажёр,BI,82.19,1,1
+Data Analyst,Аналитика,Junior,BI,82.19,2,1
+Data Analyst,Аналитика,Middle,BI,82.19,4,1
+Data Analyst,Аналитика,Senior,BI,82.19,5,1
+Data Analyst,Аналитика,Lead,BI,82.19,5,1
+Data Analyst,Аналитика,Стажёр,Excel,77.95,1,1
+Data Analyst,Аналитика,Junior,Excel,77.95,2,1
+Data Analyst,Аналитика,Middle,Excel,77.95,3,1
+Data Analyst,Аналитика,Senior,Excel,77.95,4,1
+Data Analyst,Аналитика,Lead,Excel,77.95,5,1
+Data Analyst,Аналитика,Стажёр,Data Visualization,72.72,1,0
+Data Analyst,Аналитика,Junior,Data Visualization,72.72,2,0
+Data Analyst,Аналитика,Middle,Data Visualization,72.72,3,0
+Data Analyst,Аналитика,Senior,Data Visualization,72.72,4,0
+Data Analyst,Аналитика,Lead,Data Visualization,72.72,5,0
+Data Analyst,Аналитика,Стажёр,Product Metrics,67.49,1,0
+Data Analyst,Аналитика,Junior,Product Metrics,67.49,2,0
+Data Analyst,Аналитика,Middle,Product Metrics,67.49,3,0
+Data Analyst,Аналитика,Senior,Product Metrics,67.49,4,0
+Data Analyst,Аналитика,Lead,Product Metrics,67.49,5,0
+Data Analyst,Аналитика,Стажёр,PostgreSQL,67.37,1,0
+Data Analyst,Аналитика,Junior,PostgreSQL,67.37,2,0
+Data Analyst,Аналитика,Middle,PostgreSQL,67.37,3,0
+Data Analyst,Аналитика,Senior,PostgreSQL,67.37,4,0
+Data Analyst,Аналитика,Lead,PostgreSQL,67.37,5,0
+Системный аналитик,Аналитика,Стажёр,SQL,93.17,1,1
+Системный аналитик,Аналитика,Junior,SQL,93.17,2,1
+Системный аналитик,Аналитика,Middle,SQL,93.17,4,1
+Системный аналитик,Аналитика,Senior,SQL,93.17,5,1
+Системный аналитик,Аналитика,Lead,SQL,93.17,5,1
+Системный аналитик,Аналитика,Стажёр,BPMN,87.23,1,1
+Системный аналитик,Аналитика,Junior,BPMN,87.23,2,1
+Системный аналитик,Аналитика,Middle,BPMN,87.23,4,1
+Системный аналитик,Аналитика,Senior,BPMN,87.23,5,1
+Системный аналитик,Аналитика,Lead,BPMN,87.23,5,1
+Системный аналитик,Аналитика,Стажёр,UML,86.59,1,1
+Системный аналитик,Аналитика,Junior,UML,86.59,2,1
+Системный аналитик,Аналитика,Middle,UML,86.59,4,1
+Системный аналитик,Аналитика,Senior,UML,86.59,5,1
+Системный аналитик,Аналитика,Lead,UML,86.59,5,1
+Системный аналитик,Аналитика,Стажёр,REST API,79.14,1,1
+Системный аналитик,Аналитика,Junior,REST API,79.14,2,1
+Системный аналитик,Аналитика,Middle,REST API,79.14,3,1
+Системный аналитик,Аналитика,Senior,REST API,79.14,4,1
+Системный аналитик,Аналитика,Lead,REST API,79.14,5,1
+Системный аналитик,Аналитика,Стажёр,Документация,71.41,1,0
+Системный аналитик,Аналитика,Junior,Документация,71.41,2,0
+Системный аналитик,Аналитика,Middle,Документация,71.41,3,0
+Системный аналитик,Аналитика,Senior,Документация,71.41,4,0
+Системный аналитик,Аналитика,Lead,Документация,71.41,5,0
+Системный аналитик,Аналитика,Стажёр,PostgreSQL,72.31,1,0
+Системный аналитик,Аналитика,Junior,PostgreSQL,72.31,2,0
+Системный аналитик,Аналитика,Middle,PostgreSQL,72.31,3,0
+Системный аналитик,Аналитика,Senior,PostgreSQL,72.31,4,0
+Системный аналитик,Аналитика,Lead,PostgreSQL,72.31,5,0
+Системный аналитик,Аналитика,Стажёр,Product Metrics,58.85,1,0
+Системный аналитик,Аналитика,Junior,Product Metrics,58.85,2,0
+Системный аналитик,Аналитика,Middle,Product Metrics,58.85,3,0
+Системный аналитик,Аналитика,Senior,Product Metrics,58.85,4,0
+Системный аналитик,Аналитика,Lead,Product Metrics,58.85,5,0
+QA Automation Engineer,Тестирование,Стажёр,Autotests,94.79,1,1
+QA Automation Engineer,Тестирование,Junior,Autotests,94.79,2,1
+QA Automation Engineer,Тестирование,Middle,Autotests,94.79,4,1
+QA Automation Engineer,Тестирование,Senior,Autotests,94.79,5,1
+QA Automation Engineer,Тестирование,Lead,Autotests,94.79,5,1
+QA Automation Engineer,Тестирование,Стажёр,Python,91.05,1,1
+QA Automation Engineer,Тестирование,Junior,Python,91.05,2,1
+QA Automation Engineer,Тестирование,Middle,Python,91.05,4,1
+QA Automation Engineer,Тестирование,Senior,Python,91.05,5,1
+QA Automation Engineer,Тестирование,Lead,Python,91.05,5,1
+QA Automation Engineer,Тестирование,Стажёр,JavaScript,78.39,1,1
+QA Automation Engineer,Тестирование,Junior,JavaScript,78.39,2,1
+QA Automation Engineer,Тестирование,Middle,JavaScript,78.39,4,1
+QA Automation Engineer,Тестирование,Senior,JavaScript,78.39,5,1
+QA Automation Engineer,Тестирование,Lead,JavaScript,78.39,5,1
+QA Automation Engineer,Тестирование,Стажёр,Playwright,74.24,1,1
+QA Automation Engineer,Тестирование,Junior,Playwright,74.24,2,1
+QA Automation Engineer,Тестирование,Middle,Playwright,74.24,3,1
+QA Automation Engineer,Тестирование,Senior,Playwright,74.24,4,1
+QA Automation Engineer,Тестирование,Lead,Playwright,74.24,5,1
+QA Automation Engineer,Тестирование,Стажёр,Selenium,69.53,1,0
+QA Automation Engineer,Тестирование,Junior,Selenium,69.53,2,0
+QA Automation Engineer,Тестирование,Middle,Selenium,69.53,3,0
+QA Automation Engineer,Тестирование,Senior,Selenium,69.53,4,0
+QA Automation Engineer,Тестирование,Lead,Selenium,69.53,5,0
+QA Automation Engineer,Тестирование,Стажёр,REST API,67.59,1,0
+QA Automation Engineer,Тестирование,Junior,REST API,67.59,2,0
+QA Automation Engineer,Тестирование,Middle,REST API,67.59,3,0
+QA Automation Engineer,Тестирование,Senior,REST API,67.59,4,0
+QA Automation Engineer,Тестирование,Lead,REST API,67.59,5,0
+QA Automation Engineer,Тестирование,Стажёр,CI/CD,59.02,1,0
+QA Automation Engineer,Тестирование,Junior,CI/CD,59.02,2,0
+QA Automation Engineer,Тестирование,Middle,CI/CD,59.02,3,0
+QA Automation Engineer,Тестирование,Senior,CI/CD,59.02,4,0
+QA Automation Engineer,Тестирование,Lead,CI/CD,59.02,5,0
+QA Automation Engineer,Тестирование,Стажёр,Git,52.06,1,0
+QA Automation Engineer,Тестирование,Junior,Git,52.06,2,0
+QA Automation Engineer,Тестирование,Middle,Git,52.06,3,0
+QA Automation Engineer,Тестирование,Senior,Git,52.06,4,0
+QA Automation Engineer,Тестирование,Lead,Git,52.06,5,0
+Mobile-разработчик,Мобильная разработка,Стажёр,Flutter,96.21,1,1
+Mobile-разработчик,Мобильная разработка,Junior,Flutter,96.21,2,1
+Mobile-разработчик,Мобильная разработка,Middle,Flutter,96.21,4,1
+Mobile-разработчик,Мобильная разработка,Senior,Flutter,96.21,5,1
+Mobile-разработчик,Мобильная разработка,Lead,Flutter,96.21,5,1
+Mobile-разработчик,Мобильная разработка,Стажёр,React Native,90.1,1,1
+Mobile-разработчик,Мобильная разработка,Junior,React Native,90.1,2,1
+Mobile-разработчик,Мобильная разработка,Middle,React Native,90.1,4,1
+Mobile-разработчик,Мобильная разработка,Senior,React Native,90.1,5,1
+Mobile-разработчик,Мобильная разработка,Lead,React Native,90.1,5,1
+Mobile-разработчик,Мобильная разработка,Стажёр,Dart,84.41,1,1
+Mobile-разработчик,Мобильная разработка,Junior,Dart,84.41,2,1
+Mobile-разработчик,Мобильная разработка,Middle,Dart,84.41,4,1
+Mobile-разработчик,Мобильная разработка,Senior,Dart,84.41,5,1
+Mobile-разработчик,Мобильная разработка,Lead,Dart,84.41,5,1
+Mobile-разработчик,Мобильная разработка,Стажёр,JavaScript,77.32,1,1
+Mobile-разработчик,Мобильная разработка,Junior,JavaScript,77.32,2,1
+Mobile-разработчик,Мобильная разработка,Middle,JavaScript,77.32,3,1
+Mobile-разработчик,Мобильная разработка,Senior,JavaScript,77.32,4,1
+Mobile-разработчик,Мобильная разработка,Lead,JavaScript,77.32,5,1
+Mobile-разработчик,Мобильная разработка,Стажёр,REST API,70.72,1,0
+Mobile-разработчик,Мобильная разработка,Junior,REST API,70.72,2,0
+Mobile-разработчик,Мобильная разработка,Middle,REST API,70.72,3,0
+Mobile-разработчик,Мобильная разработка,Senior,REST API,70.72,4,0
+Mobile-разработчик,Мобильная разработка,Lead,REST API,70.72,5,0
+Mobile-разработчик,Мобильная разработка,Стажёр,Git,65.8,1,0
+Mobile-разработчик,Мобильная разработка,Junior,Git,65.8,2,0
+Mobile-разработчик,Мобильная разработка,Middle,Git,65.8,3,0
+Mobile-разработчик,Мобильная разработка,Senior,Git,65.8,4,0
+Mobile-разработчик,Мобильная разработка,Lead,Git,65.8,5,0
+Mobile-разработчик,Мобильная разработка,Стажёр,UX Basics,60.41,1,0
+Mobile-разработчик,Мобильная разработка,Junior,UX Basics,60.41,2,0
+Mobile-разработчик,Мобильная разработка,Middle,UX Basics,60.41,3,0
+Mobile-разработчик,Мобильная разработка,Senior,UX Basics,60.41,4,0
+Mobile-разработчик,Мобильная разработка,Lead,UX Basics,60.41,5,0
+UI/UX-дизайнер,Дизайн,Стажёр,Figma,93.4,1,1
+UI/UX-дизайнер,Дизайн,Junior,Figma,93.4,2,1
+UI/UX-дизайнер,Дизайн,Middle,Figma,93.4,4,1
+UI/UX-дизайнер,Дизайн,Senior,Figma,93.4,5,1
+UI/UX-дизайнер,Дизайн,Lead,Figma,93.4,5,1
+UI/UX-дизайнер,Дизайн,Стажёр,UX Research,93.44,1,1
+UI/UX-дизайнер,Дизайн,Junior,UX Research,93.44,2,1
+UI/UX-дизайнер,Дизайн,Middle,UX Research,93.44,4,1
+UI/UX-дизайнер,Дизайн,Senior,UX Research,93.44,5,1
+UI/UX-дизайнер,Дизайн,Lead,UX Research,93.44,5,1
+UI/UX-дизайнер,Дизайн,Стажёр,UI Kit,87.01,1,1
+UI/UX-дизайнер,Дизайн,Junior,UI Kit,87.01,2,1
+UI/UX-дизайнер,Дизайн,Middle,UI Kit,87.01,4,1
+UI/UX-дизайнер,Дизайн,Senior,UI Kit,87.01,5,1
+UI/UX-дизайнер,Дизайн,Lead,UI Kit,87.01,5,1
+UI/UX-дизайнер,Дизайн,Стажёр,Design Systems,79.24,1,1
+UI/UX-дизайнер,Дизайн,Junior,Design Systems,79.24,2,1
+UI/UX-дизайнер,Дизайн,Middle,Design Systems,79.24,3,1
+UI/UX-дизайнер,Дизайн,Senior,Design Systems,79.24,4,1
+UI/UX-дизайнер,Дизайн,Lead,Design Systems,79.24,5,1
+UI/UX-дизайнер,Дизайн,Стажёр,UX Basics,70.97,1,0
+UI/UX-дизайнер,Дизайн,Junior,UX Basics,70.97,2,0
+UI/UX-дизайнер,Дизайн,Middle,UX Basics,70.97,3,0
+UI/UX-дизайнер,Дизайн,Senior,UX Basics,70.97,4,0
+UI/UX-дизайнер,Дизайн,Lead,UX Basics,70.97,5,0
+UI/UX-дизайнер,Дизайн,Стажёр,Product Metrics,67.34,1,0
+UI/UX-дизайнер,Дизайн,Junior,Product Metrics,67.34,2,0
+UI/UX-дизайнер,Дизайн,Middle,Product Metrics,67.34,3,0
+UI/UX-дизайнер,Дизайн,Senior,Product Metrics,67.34,4,0
+UI/UX-дизайнер,Дизайн,Lead,Product Metrics,67.34,5,0
+Product Manager,Продукт,Стажёр,Product Metrics,92.11,1,1
+Product Manager,Продукт,Junior,Product Metrics,92.11,2,1
+Product Manager,Продукт,Middle,Product Metrics,92.11,4,1
+Product Manager,Продукт,Senior,Product Metrics,92.11,5,1
+Product Manager,Продукт,Lead,Product Metrics,92.11,5,1
+Product Manager,Продукт,Стажёр,SQL,89.72,1,1
+Product Manager,Продукт,Junior,SQL,89.72,2,1
+Product Manager,Продукт,Middle,SQL,89.72,4,1
+Product Manager,Продукт,Senior,SQL,89.72,5,1
+Product Manager,Продукт,Lead,SQL,89.72,5,1
+Product Manager,Продукт,Стажёр,A/B Tests,84.57,1,1
+Product Manager,Продукт,Junior,A/B Tests,84.57,2,1
+Product Manager,Продукт,Middle,A/B Tests,84.57,4,1
+Product Manager,Продукт,Senior,A/B Tests,84.57,5,1
+Product Manager,Продукт,Lead,A/B Tests,84.57,5,1
+Product Manager,Продукт,Стажёр,UX Research,75.98,1,1
+Product Manager,Продукт,Junior,UX Research,75.98,2,1
+Product Manager,Продукт,Middle,UX Research,75.98,3,1
+Product Manager,Продукт,Senior,UX Research,75.98,4,1
+Product Manager,Продукт,Lead,UX Research,75.98,5,1
+Product Manager,Продукт,Стажёр,Roadmap,72.32,1,0
+Product Manager,Продукт,Junior,Roadmap,72.32,2,0
+Product Manager,Продукт,Middle,Roadmap,72.32,3,0
+Product Manager,Продукт,Senior,Roadmap,72.32,4,0
+Product Manager,Продукт,Lead,Roadmap,72.32,5,0
+Product Manager,Продукт,Стажёр,Analytics,63.87,1,0
+Product Manager,Продукт,Junior,Analytics,63.87,2,0
+Product Manager,Продукт,Middle,Analytics,63.87,3,0
+Product Manager,Продукт,Senior,Analytics,63.87,4,0
+Product Manager,Продукт,Lead,Analytics,63.87,5,0
+Project Manager в IT,Управление,Стажёр,Agile,96.39,1,1
+Project Manager в IT,Управление,Junior,Agile,96.39,2,1
+Project Manager в IT,Управление,Middle,Agile,96.39,4,1
+Project Manager в IT,Управление,Senior,Agile,96.39,5,1
+Project Manager в IT,Управление,Lead,Agile,96.39,5,1
+Project Manager в IT,Управление,Стажёр,Scrum,84.14,1,1
+Project Manager в IT,Управление,Junior,Scrum,84.14,2,1
+Project Manager в IT,Управление,Middle,Scrum,84.14,4,1
+Project Manager в IT,Управление,Senior,Scrum,84.14,5,1
+Project Manager в IT,Управление,Lead,Scrum,84.14,5,1
+Project Manager в IT,Управление,Стажёр,Roadmap,81.52,1,1
+Project Manager в IT,Управление,Junior,Roadmap,81.52,2,1
+Project Manager в IT,Управление,Middle,Roadmap,81.52,4,1
+Project Manager в IT,Управление,Senior,Roadmap,81.52,5,1
+Project Manager в IT,Управление,Lead,Roadmap,81.52,5,1
+Project Manager в IT,Управление,Стажёр,Документация,76.53,1,1
+Project Manager в IT,Управление,Junior,Документация,76.53,2,1
+Project Manager в IT,Управление,Middle,Документация,76.53,3,1
+Project Manager в IT,Управление,Senior,Документация,76.53,4,1
+Project Manager в IT,Управление,Lead,Документация,76.53,5,1
+Project Manager в IT,Управление,Стажёр,Risk Management,70.43,1,0
+Project Manager в IT,Управление,Junior,Risk Management,70.43,2,0
+Project Manager в IT,Управление,Middle,Risk Management,70.43,3,0
+Project Manager в IT,Управление,Senior,Risk Management,70.43,4,0
+Project Manager в IT,Управление,Lead,Risk Management,70.43,5,0
+Project Manager в IT,Управление,Стажёр,Analytics,66.11,1,0
+Project Manager в IT,Управление,Junior,Analytics,66.11,2,0
+Project Manager в IT,Управление,Middle,Analytics,66.11,3,0
+Project Manager в IT,Управление,Senior,Analytics,66.11,4,0
+Project Manager в IT,Управление,Lead,Analytics,66.11,5,0
+Bitrix-разработчик,CMS/e-commerce,Стажёр,Bitrix,97.3,1,1
+Bitrix-разработчик,CMS/e-commerce,Junior,Bitrix,97.3,2,1
+Bitrix-разработчик,CMS/e-commerce,Middle,Bitrix,97.3,4,1
+Bitrix-разработчик,CMS/e-commerce,Senior,Bitrix,97.3,5,1
+Bitrix-разработчик,CMS/e-commerce,Lead,Bitrix,97.3,5,1
+Bitrix-разработчик,CMS/e-commerce,Стажёр,PHP,87.41,1,1
+Bitrix-разработчик,CMS/e-commerce,Junior,PHP,87.41,2,1
+Bitrix-разработчик,CMS/e-commerce,Middle,PHP,87.41,4,1
+Bitrix-разработчик,CMS/e-commerce,Senior,PHP,87.41,5,1
+Bitrix-разработчик,CMS/e-commerce,Lead,PHP,87.41,5,1
+Bitrix-разработчик,CMS/e-commerce,Стажёр,JavaScript,87.02,1,1
+Bitrix-разработчик,CMS/e-commerce,Junior,JavaScript,87.02,2,1
+Bitrix-разработчик,CMS/e-commerce,Middle,JavaScript,87.02,4,1
+Bitrix-разработчик,CMS/e-commerce,Senior,JavaScript,87.02,5,1
+Bitrix-разработчик,CMS/e-commerce,Lead,JavaScript,87.02,5,1
+Bitrix-разработчик,CMS/e-commerce,Стажёр,HTML/CSS,76.72,1,1
+Bitrix-разработчик,CMS/e-commerce,Junior,HTML/CSS,76.72,2,1
+Bitrix-разработчик,CMS/e-commerce,Middle,HTML/CSS,76.72,3,1
+Bitrix-разработчик,CMS/e-commerce,Senior,HTML/CSS,76.72,4,1
+Bitrix-разработчик,CMS/e-commerce,Lead,HTML/CSS,76.72,5,1
+Bitrix-разработчик,CMS/e-commerce,Стажёр,SQL,72.55,1,0
+Bitrix-разработчик,CMS/e-commerce,Junior,SQL,72.55,2,0
+Bitrix-разработчик,CMS/e-commerce,Middle,SQL,72.55,3,0
+Bitrix-разработчик,CMS/e-commerce,Senior,SQL,72.55,4,0
+Bitrix-разработчик,CMS/e-commerce,Lead,SQL,72.55,5,0
+Bitrix-разработчик,CMS/e-commerce,Стажёр,REST API,63.41,1,0
+Bitrix-разработчик,CMS/e-commerce,Junior,REST API,63.41,2,0
+Bitrix-разработчик,CMS/e-commerce,Middle,REST API,63.41,3,0
+Bitrix-разработчик,CMS/e-commerce,Senior,REST API,63.41,4,0
+Bitrix-разработчик,CMS/e-commerce,Lead,REST API,63.41,5,0
+Bitrix-разработчик,CMS/e-commerce,Стажёр,Git,57.68,1,0
+Bitrix-разработчик,CMS/e-commerce,Junior,Git,57.68,2,0
+Bitrix-разработчик,CMS/e-commerce,Middle,Git,57.68,3,0
+Bitrix-разработчик,CMS/e-commerce,Senior,Git,57.68,4,0
+Bitrix-разработчик,CMS/e-commerce,Lead,Git,57.68,5,0
+WordPress-разработчик,CMS/e-commerce,Стажёр,WordPress,96.34,1,1
+WordPress-разработчик,CMS/e-commerce,Junior,WordPress,96.34,2,1
+WordPress-разработчик,CMS/e-commerce,Middle,WordPress,96.34,4,1
+WordPress-разработчик,CMS/e-commerce,Senior,WordPress,96.34,5,1
+WordPress-разработчик,CMS/e-commerce,Lead,WordPress,96.34,5,1
+WordPress-разработчик,CMS/e-commerce,Стажёр,PHP,88.98,1,1
+WordPress-разработчик,CMS/e-commerce,Junior,PHP,88.98,2,1
+WordPress-разработчик,CMS/e-commerce,Middle,PHP,88.98,4,1
+WordPress-разработчик,CMS/e-commerce,Senior,PHP,88.98,5,1
+WordPress-разработчик,CMS/e-commerce,Lead,PHP,88.98,5,1
+WordPress-разработчик,CMS/e-commerce,Стажёр,JavaScript,83.65,1,1
+WordPress-разработчик,CMS/e-commerce,Junior,JavaScript,83.65,2,1
+WordPress-разработчик,CMS/e-commerce,Middle,JavaScript,83.65,4,1
+WordPress-разработчик,CMS/e-commerce,Senior,JavaScript,83.65,5,1
+WordPress-разработчик,CMS/e-commerce,Lead,JavaScript,83.65,5,1
+WordPress-разработчик,CMS/e-commerce,Стажёр,HTML/CSS,81.85,1,1
+WordPress-разработчик,CMS/e-commerce,Junior,HTML/CSS,81.85,2,1
+WordPress-разработчик,CMS/e-commerce,Middle,HTML/CSS,81.85,3,1
+WordPress-разработчик,CMS/e-commerce,Senior,HTML/CSS,81.85,4,1
+WordPress-разработчик,CMS/e-commerce,Lead,HTML/CSS,81.85,5,1
+WordPress-разработчик,CMS/e-commerce,Стажёр,SQL,72.96,1,0
+WordPress-разработчик,CMS/e-commerce,Junior,SQL,72.96,2,0
+WordPress-разработчик,CMS/e-commerce,Middle,SQL,72.96,3,0
+WordPress-разработчик,CMS/e-commerce,Senior,SQL,72.96,4,0
+WordPress-разработчик,CMS/e-commerce,Lead,SQL,72.96,5,0
+WordPress-разработчик,CMS/e-commerce,Стажёр,SEO Basics,65.27,1,0
+WordPress-разработчик,CMS/e-commerce,Junior,SEO Basics,65.27,2,0
+WordPress-разработчик,CMS/e-commerce,Middle,SEO Basics,65.27,3,0
+WordPress-разработчик,CMS/e-commerce,Senior,SEO Basics,65.27,4,0
+WordPress-разработчик,CMS/e-commerce,Lead,SEO Basics,65.27,5,0
+WordPress-разработчик,CMS/e-commerce,Стажёр,Git,61.08,1,0
+WordPress-разработчик,CMS/e-commerce,Junior,Git,61.08,2,0
+WordPress-разработчик,CMS/e-commerce,Middle,Git,61.08,3,0
+WordPress-разработчик,CMS/e-commerce,Senior,Git,61.08,4,0
+WordPress-разработчик,CMS/e-commerce,Lead,Git,61.08,5,0
+E-commerce разработчик,E-commerce,Стажёр,Bitrix,95.61,1,1
+E-commerce разработчик,E-commerce,Junior,Bitrix,95.61,2,1
+E-commerce разработчик,E-commerce,Middle,Bitrix,95.61,4,1
+E-commerce разработчик,E-commerce,Senior,Bitrix,95.61,5,1
+E-commerce разработчик,E-commerce,Lead,Bitrix,95.61,5,1
+E-commerce разработчик,E-commerce,Стажёр,React,88.79,1,1
+E-commerce разработчик,E-commerce,Junior,React,88.79,2,1
+E-commerce разработчик,E-commerce,Middle,React,88.79,4,1
+E-commerce разработчик,E-commerce,Senior,React,88.79,5,1
+E-commerce разработчик,E-commerce,Lead,React,88.79,5,1
+E-commerce разработчик,E-commerce,Стажёр,Node.js,83.06,1,1
+E-commerce разработчик,E-commerce,Junior,Node.js,83.06,2,1
+E-commerce разработчик,E-commerce,Middle,Node.js,83.06,4,1
+E-commerce разработчик,E-commerce,Senior,Node.js,83.06,5,1
+E-commerce разработчик,E-commerce,Lead,Node.js,83.06,5,1
+E-commerce разработчик,E-commerce,Стажёр,PostgreSQL,76.94,1,1
+E-commerce разработчик,E-commerce,Junior,PostgreSQL,76.94,2,1
+E-commerce разработчик,E-commerce,Middle,PostgreSQL,76.94,3,1
+E-commerce разработчик,E-commerce,Senior,PostgreSQL,76.94,4,1
+E-commerce разработчик,E-commerce,Lead,PostgreSQL,76.94,5,1
+E-commerce разработчик,E-commerce,Стажёр,REST API,65.23,1,0
+E-commerce разработчик,E-commerce,Junior,REST API,65.23,2,0
+E-commerce разработчик,E-commerce,Middle,REST API,65.23,3,0
+E-commerce разработчик,E-commerce,Senior,REST API,65.23,4,0
+E-commerce разработчик,E-commerce,Lead,REST API,65.23,5,0
+E-commerce разработчик,E-commerce,Стажёр,Docker,66.23,1,0
+E-commerce разработчик,E-commerce,Junior,Docker,66.23,2,0
+E-commerce разработчик,E-commerce,Middle,Docker,66.23,3,0
+E-commerce разработчик,E-commerce,Senior,Docker,66.23,4,0
+E-commerce разработчик,E-commerce,Lead,Docker,66.23,5,0
+E-commerce разработчик,E-commerce,Стажёр,SEO Basics,62.96,1,0
+E-commerce разработчик,E-commerce,Junior,SEO Basics,62.96,2,0
+E-commerce разработчик,E-commerce,Middle,SEO Basics,62.96,3,0
+E-commerce разработчик,E-commerce,Senior,SEO Basics,62.96,4,0
+E-commerce разработчик,E-commerce,Lead,SEO Basics,62.96,5,0

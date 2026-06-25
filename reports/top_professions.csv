@@ -1,0 +1,26 @@
+profession,industry,experience_level,avg_demand,vacancies,salary_rub,competition
+Data Engineer,Данные,Lead,53.18,8229.0,204644.0,43.82
+Fullstack-разработчик,Веб-разработка,Lead,51.44,7336.0,201378.0,43.7
+ML Engineer,Искусственный интеллект,Lead,50.6,7149.0,201577.0,46.63
+DevOps-инженер,Инфраструктура,Lead,50.07,7715.0,203118.0,43.16
+Data Engineer,Данные,Senior,49.18,12303.0,162850.0,47.96
+Fullstack-разработчик,Веб-разработка,Senior,49.08,10920.0,164806.0,46.71
+ML Engineer,Искусственный интеллект,Senior,48.84,11942.0,164742.0,47.56
+JavaScript Developer,Frontend/Backend,Lead,48.03,6793.0,199993.0,46.09
+Data Engineer,Данные,Middle,46.84,16902.0,117529.0,56.69
+DevOps-инженер,Инфраструктура,Senior,46.73,11640.0,162667.0,51.05
+Backend-разработчик,Веб-разработка,Lead,46.32,6475.0,195132.0,48.7
+Fullstack-разработчик,Веб-разработка,Middle,46.31,17476.0,115533.0,59.18
+ML Engineer,Искусственный интеллект,Middle,45.63,15435.0,114187.0,59.02
+Frontend-разработчик,Веб-разработка,Lead,45.36,6296.0,195374.0,47.9
+Python Web Developer,Backend,Lead,44.3,6218.0,196086.0,46.99
+Backend-разработчик,Веб-разработка,Senior,43.84,10553.0,157848.0,51.31
+DevOps-инженер,Инфраструктура,Middle,43.6,15411.0,113799.0,58.5
+JavaScript Developer,Frontend/Backend,Senior,43.57,11262.0,155643.0,52.5
+JavaScript Developer,Frontend/Backend,Middle,42.63,12993.0,112624.0,60.19
+Data Analyst,Аналитика,Lead,42.41,5644.0,181629.0,48.0
+Backend-разработчик,Веб-разработка,Middle,42.19,13447.0,112704.0,58.56
+Python Web Developer,Backend,Senior,42.05,9082.0,158733.0,51.49
+QA Automation Engineer,Тестирование,Lead,41.09,5271.0,186291.0,49.28
+Frontend-разработчик,Веб-разработка,Senior,40.81,9286.0,151027.0,50.5
+Frontend-разработчик,Веб-разработка,Middle,40.27,11886.0,110691.0,61.19

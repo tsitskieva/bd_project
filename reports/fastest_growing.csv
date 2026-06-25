@@ -1,0 +1,13 @@
+technology,first_demand,last_demand,growth_percent
+FastAPI,25.57,41.41,61.91
+Yandex Cloud,25.89,39.29,51.76
+Svelte,18.13,25.71,41.81
+VK Cloud,17.02,24.03,41.14
+Rust,12.33,16.71,35.55
+Next.js,31.77,42.53,33.86
+Kubernetes,34.83,45.5,30.61
+Docker,45.05,53.64,19.07
+Go,28.55,32.28,13.1
+TypeScript,47.36,52.91,11.71
+Redis,26.89,28.26,5.07
+PostgreSQL,47.81,49.56,3.67
